@@ -88,17 +88,12 @@ function Home() {
       <nav className="fixed top-0 left-0 right-0 z-50 bg-background/90 backdrop-blur-md border-b border-border">
         <div className="container mx-auto px-6 h-20 flex items-center justify-between">
           {/* Logo */}
-          <a href="#" className="flex items-center gap-3 group">
-            <div className="w-10 h-10 rounded bg-primary flex items-center justify-center shadow-md group-hover:bg-primary/90 transition-colors">
-              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-7 h-7">
-                <path d="M20 4L34 12V28L20 36L6 28V12L20 4Z" fill="hsl(var(--secondary))" fillOpacity="0.2" stroke="hsl(var(--secondary))" strokeWidth="2"/>
-                <path d="M13 20H27M20 13V27" stroke="white" strokeWidth="2.5" strokeLinecap="round"/>
-              </svg>
-            </div>
-            <div className="leading-none">
-              <div className="font-arabic font-extrabold text-lg text-primary leading-tight">الخديوي</div>
-              <div className="text-xs font-bold tracking-widest text-secondary uppercase">AL-KHEDIVI</div>
-            </div>
+          <a href="#" className="flex items-center" data-testid="link-home-logo">
+            <img
+              src="/alkhedivi-logo.jpeg"
+              alt="Al-Khedivi General Supplies & Contracting"
+              className="h-14 w-auto object-contain"
+            />
           </a>
 
           <div className="hidden md:flex items-center gap-8 font-medium text-sm">
@@ -124,8 +119,8 @@ function Home() {
       </nav>
 
       {/* Hero */}
-      <section className="relative pt-32 pb-20 md:pt-48 md:pb-32 flex items-center bg-primary text-primary-foreground min-h-[90vh]">
-        <div className="absolute inset-0 opacity-10 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-white to-transparent mix-blend-overlay"></div>
+      <section className="relative pt-32 pb-20 md:pt-48 md:pb-32 flex items-center text-white min-h-[90vh]" style={{background: "linear-gradient(135deg, hsl(203 72% 18%) 0%, hsl(203 72% 28%) 50%, hsl(25 82% 32%) 100%)"}}>
+        <div className="absolute inset-0 opacity-[0.07] bg-[radial-gradient(ellipse_at_top_right,_white,_transparent_60%)]"></div>
         <div className="container mx-auto px-6 relative z-10">
           <motion.div 
             initial="hidden"
@@ -261,7 +256,7 @@ function Home() {
       </section>
 
       {/* How It Works */}
-      <section className="py-24 bg-primary text-primary-foreground relative overflow-hidden">
+      <section className="py-24 text-white relative overflow-hidden" style={{background: "linear-gradient(135deg, hsl(203 72% 18%) 0%, hsl(203 72% 26%) 100%)"}}>
         <div className="absolute top-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-secondary/50 to-transparent"></div>
         <div className="container mx-auto px-6">
           <div className="text-center mb-20" dir="rtl">
@@ -432,7 +427,7 @@ function Home() {
       </section>
 
       {/* Footer */}
-      <footer className="bg-[#0f1523] text-white/60 py-12 border-t border-white/10">
+      <footer className="text-white/60 py-12 border-t border-white/10" style={{background: "hsl(203 72% 10%)"}}>
         <div className="container mx-auto px-6 max-w-6xl">
           <div className="flex flex-col md:flex-row justify-between items-center gap-6 text-sm mb-8">
             <div className="text-center md:text-left">
